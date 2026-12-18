@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF9A3C"/>
+      <stop offset="0.55" stop-color="#F26A0F"/>
+      <stop offset="1" stop-color="#C2410C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.3" cy="0.15" r="0.8">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFE9D2"/>
+    </linearGradient>
+  </defs>
+  <rect x="32" y="32" width="960" height="960" rx="220" fill="url(#bg)"/>
+  <rect x="32" y="32" width="960" height="960" rx="220" fill="url(#glow)"/>
+  <rect x="52" y="52" width="920" height="920" rx="202" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="4"/>
+
+  <!-- CTW wordmark (on top of the icons) -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="50" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M384 246 A84 84 0 1 0 384 380"/>
+    <path d="M446 232 L594 232 M520 232 L520 394"/>
+    <path d="M628 232 L668 394 L708 288 L748 394 L788 232"/>
+  </g>
+
+  <!-- divider -->
+  <rect x="452" y="440" width="120" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.55"/>
+
+  <!-- open book -->
+  <g>
+    <path d="M512 712 C440 668 338 664 252 694 L252 860 C338 832 440 836 512 878 Z" fill="url(#page)"/>
+    <path d="M512 712 C584 668 686 664 772 694 L772 860 C686 832 584 836 512 878 Z" fill="url(#page)"/>
+    <path d="M512 712 L512 878" stroke="#E2742A" stroke-width="8" stroke-linecap="round"/>
+    <g stroke="#F3B37C" stroke-width="7" stroke-linecap="round" fill="none">
+      <path d="M300 734 C360 716 420 718 470 740"/>
+      <path d="M300 774 C360 756 420 758 470 780"/>
+      <path d="M554 740 C604 718 664 716 724 734"/>
+      <path d="M554 780 C604 758 664 756 724 774"/>
+    </g>
+  </g>
+
+  <!-- graduation cap -->
+  <g>
+    <path d="M404 600 L404 666 C404 690 460 708 512 708 C564 708 620 690 620 666 L620 600 Z" fill="#2A1407"/>
+    <path d="M512 488 L728 568 L512 648 L296 568 Z" fill="#3A1C0A"/>
+    <path d="M512 488 L728 568 L512 648 L296 568 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="4"/>
+    <path d="M512 568 L676 610 L676 690" fill="none" stroke="#FFC46B" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="512" cy="568" r="14" fill="#FFC46B"/>
+    <path d="M664 688 L688 688 L696 730 L656 730 Z" fill="#FFC46B"/>
+  </g>
+</svg>
